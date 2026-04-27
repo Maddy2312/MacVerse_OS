@@ -1,0 +1,13 @@
+.cards {
+  overflow: scroll;
+  height: 100%;
+}
+.cards .card {
+  max-width: 25rem;
+  padding: 1rem 0.75rem;
+  background-color: #1c1c1c;
+  border-radius: 0.5rem;
+}
+.cards .card img {
+  width: 100%;
+}/*# sourceMappingURL=Github.css.map */
